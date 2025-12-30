@@ -10,11 +10,11 @@ class Settings(BaseSettings):
     app_host: str = "0.0.0.0"
 
     #database
-    db_user: str = Field(..., env="DB_USER")
-    db_password: str = Field(..., env="DB_PASSWORD")
-    db_host: str = Field(..., env="DB_HOST")
-    db_port: int = Field(..., env="DB_PORT")
-    db_name: str = Field(..., env="DB_NAME")
+    db_user: str = Field(default="postgres", env="POSTGRES_USER")
+    db_password: str = Field(default="postgres", env="POSTGRES_PASSWORD")
+    db_host: str = Field(default="localhost", env="DB_HOST")
+    db_port: int = Field(default=5432, env="DB_PORT")
+    db_name: str = Field(default="fastapi_auth", env="POSTGRES_DB")
     
     @property
     def database_url(self):
@@ -26,5 +26,6 @@ class Settings(BaseSettings):
     class Config:
         env_file = ".env"
         env_file_encoding = "utf-8"
+        extra = "ignore"
 
 settings = Settings()

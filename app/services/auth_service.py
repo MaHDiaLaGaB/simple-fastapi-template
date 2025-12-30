@@ -1,8 +1,8 @@
 from sqlalchemy.orm import Session
 from fastapi import HTTPException
-from models.users import User
-from schemas.users import UserCreate, UserResponse, UserLogin
-from utils.security import hash_password, verify_password, decode_access_token, create_access_token
+from app.models.users import User
+from app.schemas.users import UserCreate, UserResponse, UserLogin
+from app.utils.security import hash_password, verify_password, decode_access_token, create_access_token
 from uuid import UUID
 
 
