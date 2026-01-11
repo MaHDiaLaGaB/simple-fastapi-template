@@ -1,8 +1,8 @@
-from services.auth_service import AuthService
+from app.services.auth_service import AuthService
 from fastapi import APIRouter, Depends
-from schemas.users import UserCreate, UserLogin
+from app.schemas.users import UserCreate, UserLogin
 from sqlalchemy.orm import Session
-from db.database import get_db
+from app.db.database import get_db
 
 
 router = APIRouter()

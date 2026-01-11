@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     #database
     db_user: str = Field(default="postgres", env="POSTGRES_USER")
     db_password: str = Field(default="postgres", env="POSTGRES_PASSWORD")
-    db_host: str = Field(default="localhost", env="DB_HOST")
+    db_host: str = Field(default="postgres", env="DB_HOST")
     db_port: int = Field(default=5432, env="DB_PORT")
     db_name: str = Field(default="fastapi_auth", env="POSTGRES_DB")
     

@@ -1,5 +1,5 @@
 from fastapi import APIRouter, status
-from schemas.health import Health
+from app.schemas.health import Health
 router = APIRouter()
 
 @router.get("/", response_model=Health)

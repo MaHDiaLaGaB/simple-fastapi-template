@@ -1,4 +1,4 @@
-from api.v1 import health, auth
+from app.api.v1 import health, auth
 from fastapi import APIRouter
 
 main_router = APIRouter()
